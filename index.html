@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Strength & Breach Checker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h1>Password Security Checker</h1>
+    <p class="subtitle">All checks run locally in your browser using SHA-1 k-anonymity.</p>
+
+    <div class="input-group">
+      <input type="password" id="passwordInput" placeholder="Enter a password to test..." autocomplete="off">
+      <button type="button" id="toggleBtn">Show</button>
+    </div>
+
+    <div class="meter-container">
+      <div id="strengthBar" class="meter-bar"></div>
+    </div>
+
+    <div class="stats">
+      <span id="strengthLabel">Strength: —</span>
+      <span id="entropyLabel">Entropy: 0 bits</span>
+    </div>
+
+    <ul id="feedbackList" class="feedback"></ul>
+
+    <button type="button" id="breachBtn" class="primary-btn">Check Data Breaches</button>
+    <div id="breachResult" class="breach-box hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
